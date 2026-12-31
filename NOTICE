@@ -1,0 +1,37 @@
+omarchy-tahoe-icons
+Copyright (C) 2026 Vitor Rau
+
+This program is free software: you can redistribute it and/or modify it under
+the terms of the GNU General Public License, version 3, as published by the Free
+Software Foundation. It comes with ABSOLUTELY NO WARRANTY. See LICENSE.
+SPDX-License-Identifier: GPL-3.0-only
+
+This is an independent community project. It is not affiliated with, endorsed by
+or sponsored by Apple, Omarchy, the Omacom Foundation, or the makers of any
+application shown. "Omarchy" is a trademark of the Omacom Foundation. "macOS" and
+"Tahoe" are trademarks of Apple Inc. "macOS Tahoe-inspired" describes a visual
+style only.
+
+Application names and logos belong to their owners and are used only to identify
+the applications. No owner has approved these icons. A copyright license on a
+drawing grants no trademark right. If you own a mark and want its icon changed or
+removed, open an issue.
+
+26 icons are unmodified copies from the MacTahoe icon theme, GPL-3.0,
+Copyright (C) Vince Liuice and contributors, copied on 2026-12-30:
+https://github.com/vinceliuice/MacTahoe-icon-theme
+  nvim.svg    shows the Neovim logo by Jason Long, CC BY 3.0
+  fcitx.svg   shows Tux by Larry Ewing, made with The GIMP
+
+Exceptions to GPL-3.0-only, which keep the license of the work they come from:
+  30 icons based on MIT projects      MIT (notices in LICENSES/upstream)
+  foot.svg                            CC-BY-SA-4.0 (logo by Lennard Hofmann)
+  herdr.svg, omarchy-agent.svg        Apache-2.0
+
+provenance.toml records every file; THIRD_PARTY.md lists sources and brands.
+preview.png and the images in docs/images are compilations of these drawings;
+each drawing in them keeps its own license.
+
+The original drawings and the code were produced with the help of an AI
+assistant. Copyright protection for AI-assisted work varies by jurisdiction and
+may be limited.

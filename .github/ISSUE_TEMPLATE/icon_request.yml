@@ -1,0 +1,9 @@
+name: Icon request
+description: Ask for an icon for an application
+title: "Icon: "
+labels: [icon-request]
+body:
+  - {type: input, id: app, attributes: {label: Application}, validations: {required: true}}
+  - {type: input, id: icon, attributes: {label: "Icon= value in its desktop entry"}, validations: {required: true}}
+  - {type: input, id: url, attributes: {label: Project URL}, validations: {required: true}}
+  - {type: input, id: license, attributes: {label: "License of its logo, with a link, if you know it"}}

@@ -1,0 +1,18 @@
+# Icon= name -> icon name inside a MacTahoe theme that you installed yourself.
+# The pack ships its own drawing for these 13 names, because MacTahoe's version
+# follows Apple's artwork. If MacTahoe is installed, `tahoe-icons sync` links to
+# your copy instead. Turn it off with --no-mactahoe.
+[icons]
+"applications-system" = "applications-system"
+"cups" = "printer"
+"document-print-preview" = "printer"
+"drive-removable-media" = "drive-removable-media"
+"hwloc" = "hwloc"
+"libreoffice-calc" = "libreoffice-calc"
+"libreoffice-impress" = "libreoffice-impress"
+"libreoffice-writer" = "libreoffice-writer"
+"map-globe" = "gnome-maps"
+"omacalc" = "accessories-calculator"
+"omarchy-browser" = "web-browser"
+"org.gnome.DiskUtility" = "gnome-disks"
+"printer" = "printer"

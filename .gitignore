@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+dist/
+*.bak
+*.log
+*.tar.gz
+.env
+.claude/

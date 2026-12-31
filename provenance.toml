@@ -1,0 +1,610 @@
+# Where every drawing in the pack comes from. CI fails if an SVG has no entry.
+# class: original | derived-omarchy | derived-other | mactahoe (unmodified copy, checked by sha256)
+# license: the copyright license of the file. It says nothing about trademarks.
+# mark: who owns the brand shown, and what their published terms say (read 2026-12-30):
+#   permission = they ask for approval before their logo is used; rules = usage rules, such as "do not alter";
+#   not-read = no terms were found, or the page could not be read.
+# Except for the MacTahoe copies, drawings were written as SVG code with an AI assistant and reviewed by the maintainer.
+
+[icons."1password"]
+class = "mactahoe"
+license = "GPL-3.0-only"
+modifications = "None. Copied byte for byte on 2026-12-30; only the file name differs."
+sha256 = "6db09172db275624ad8aca6857d44660421c5ef8550f2d1a4ee23fd9d94c2807"
+mark = { owner = "1Password", terms = "not-read", url = "https://1password.com/press" }
+sources = [{ name = "MacTahoe icon theme", url = "https://github.com/vinceliuice/MacTahoe-icon-theme/blob/839848b9a8a38a92a6936e30c4abe35cc6f2546d/src/apps/scalable/keyring-manager.svg", author = "Vince Liuice and contributors", revision = "839848b" }]
+
+[icons."aether"]
+class = "derived-other"
+license = "MIT"
+modifications = "App logo redrawn on a new tile."
+changed = "2026-12-30"
+sources = [{ name = "aether", url = "https://github.com/omacom/aether", author = "omacom", revision = "201b7e0" }]
+
+[icons."applications-system"]
+class = "original"
+license = "GPL-3.0-only"
+modifications = "Drawn for this project."
+changed = "2026-12-30"
+sources = []
+
+[icons."basecamp"]
+class = "derived-omarchy"
+license = "MIT"
+modifications = "Hills from the template on a new Tahoe tile."
+changed = "2026-12-30"
+mark = { owner = "37signals", terms = "not-read", url = "https://basecamp.com/about/press" }
+sources = [{ name = "Omarchy Papercraft template", url = "https://github.com/omacom/omarchy", author = "David Heinemeier Hansson", revision = "d1d1735" }]
+
+[icons."btop"]
+class = "mactahoe"
+license = "GPL-3.0-only"
+modifications = "None. Copied byte for byte on 2026-12-30; only the file name differs."
+sha256 = "1e24101863f7387b276c5bb28cda396bc141140c0029c88f90c1494a0af50848"
+sources = [{ name = "MacTahoe icon theme", url = "https://github.com/vinceliuice/MacTahoe-icon-theme/blob/839848b9a8a38a92a6936e30c4abe35cc6f2546d/src/apps/scalable/btop.svg", author = "Vince Liuice and contributors", revision = "839848b" }]
+
+[icons."chatgpt"]
+class = "derived-omarchy"
+license = "MIT"
+modifications = "Blossom outline from the template on a new Tahoe tile."
+changed = "2026-12-30"
+mark = { owner = "OpenAI", terms = "permission", url = "https://openai.com/brand/" }
+sources = [{ name = "Omarchy Papercraft template", url = "https://github.com/omacom/omarchy", author = "David Heinemeier Hansson", revision = "d1d1735" }]
+
+[icons."claude-desktop"]
+class = "derived-omarchy"
+license = "MIT"
+modifications = "Spark outline from the template on a new Tahoe tile."
+changed = "2026-12-30"
+mark = { owner = "Anthropic", terms = "permission", url = "https://www.anthropic.com/legal/trademark-guidelines" }
+sources = [{ name = "Omarchy Papercraft template", url = "https://github.com/omacom/omarchy", author = "David Heinemeier Hansson", revision = "d1d1735" }]
+
+[icons."cliamp"]
+class = "derived-omarchy"
+license = "MIT"
+modifications = "New Tahoe tile, colours and depth; the composition follows the Omarchy template."
+changed = "2026-12-30"
+sources = [{ name = "Omarchy Papercraft template", url = "https://github.com/omacom/omarchy", author = "David Heinemeier Hansson", revision = "d1d1735" }, { name = "cliamp", url = "https://github.com/bjarneo/cliamp", author = "Bjarne Øverli", revision = "b4c1df8" }]
+
+[icons."CMakeSetup"]
+class = "mactahoe"
+license = "GPL-3.0-only"
+modifications = "None. Copied byte for byte on 2026-12-30; only the file name differs."
+sha256 = "9989138f57a71a63fcbac6ccbab42e8af072ef2735b0b3321fd808ea63fd077d"
+sources = [{ name = "MacTahoe icon theme", url = "https://github.com/vinceliuice/MacTahoe-icon-theme/blob/839848b9a8a38a92a6936e30c4abe35cc6f2546d/src/apps/scalable/cmake.svg", author = "Vince Liuice and contributors", revision = "839848b" }]
+
+[icons."com.gitbutler.gitbutler"]
+class = "mactahoe"
+license = "GPL-3.0-only"
+modifications = "None. Copied byte for byte on 2026-12-30; only the file name differs."
+sha256 = "fafc14bf79fa3a56b7f117ba326198b9d88499858b246e7c8386b5e75e9e74ee"
+mark = { owner = "GitButler", terms = "rules", url = "https://github.com/gitbutlerapp/gitbutler/blob/master/LICENSE.md" }
+sources = [{ name = "MacTahoe icon theme", url = "https://github.com/vinceliuice/MacTahoe-icon-theme/blob/839848b9a8a38a92a6936e30c4abe35cc6f2546d/src/apps/scalable/gitbutler.svg", author = "Vince Liuice and contributors", revision = "839848b" }]
+
+[icons."com.github.PintaProject.Pinta"]
+class = "derived-other"
+license = "MIT"
+modifications = "App SVG placed on a new tile; editor metadata removed."
+changed = "2026-12-30"
+sources = [{ name = "Pinta", url = "https://github.com/PintaProject/Pinta", author = "Jonathan Pobst and Pinta contributors", revision = "9fedfda" }]
+
+[icons."cups"]
+class = "original"
+license = "GPL-3.0-only"
+modifications = "Drawn for this project."
+changed = "2026-12-30"
+sources = []
+
+[icons."disktree"]
+class = "derived-omarchy"
+license = "MIT"
+modifications = "New Tahoe tile, colours and depth; the composition follows the Omarchy template."
+changed = "2026-12-30"
+sources = [{ name = "Omarchy Papercraft template", url = "https://github.com/omacom/omarchy", author = "David Heinemeier Hansson", revision = "d1d1735" }, { name = "disktree", url = "https://github.com/tobi/disktree", author = "Tobi Lütke", revision = "a487cc7" }]
+
+[icons."document-print-preview"]
+class = "original"
+license = "GPL-3.0-only"
+modifications = "Drawn for this project."
+changed = "2026-12-30"
+sources = []
+
+[icons."drive-removable-media"]
+class = "original"
+license = "GPL-3.0-only"
+modifications = "Drawn for this project."
+changed = "2026-12-30"
+sources = []
+
+[icons."engineering.super.app"]
+class = "original"
+license = "GPL-3.0-only"
+modifications = "Drawn for this project after the look of the app's icon."
+changed = "2026-12-30"
+mark = { owner = "super.engineering", terms = "not-read", url = "https://super.engineering" }
+sources = []
+
+[icons."fantasi"]
+class = "derived-omarchy"
+license = "MIT"
+modifications = "New Tahoe tile, colours and depth; the composition follows the Omarchy template."
+changed = "2026-12-30"
+sources = [{ name = "Omarchy Papercraft template", url = "https://github.com/omacom/omarchy", author = "David Heinemeier Hansson", revision = "d1d1735" }, { name = "fantasi", url = "https://github.com/omacom/fantasi", author = "David Heinemeier Hansson", revision = "75f7815" }]
+
+[icons."fcitx"]
+class = "mactahoe"
+license = "GPL-3.0-only"
+modifications = "None. Copied byte for byte on 2026-12-30; only the file name differs."
+sha256 = "e75e66fb2a23614561555eb5943660c730f247395001bf2a26294c2ab6c92c24"
+sources = [{ name = "MacTahoe icon theme", url = "https://github.com/vinceliuice/MacTahoe-icon-theme/blob/839848b9a8a38a92a6936e30c4abe35cc6f2546d/src/apps/scalable/fcitx.svg", author = "Vince Liuice and contributors", revision = "839848b" }, { name = "Tux, the Linux mascot (free use with credit)", url = "https://github.com/torvalds/linux/blob/master/Documentation/images/COPYING-logo", author = "Larry Ewing, made with The GIMP", revision = "1996" }]
+
+[icons."flowtunes"]
+class = "derived-omarchy"
+license = "MIT"
+modifications = "New Tahoe tile, colours and depth; the composition follows the Omarchy template."
+changed = "2026-12-30"
+sources = [{ name = "Omarchy Papercraft template", url = "https://github.com/omacom/omarchy", author = "David Heinemeier Hansson", revision = "d1d1735" }, { name = "flowtunes", url = "https://github.com/omacom/flowtunes", author = "David Heinemeier Hansson", revision = "f6a7349" }]
+
+[icons."folio"]
+class = "derived-omarchy"
+license = "MIT"
+modifications = "New Tahoe tile, colours and depth; the composition follows the Omarchy template."
+changed = "2026-12-30"
+sources = [{ name = "Omarchy Papercraft template", url = "https://github.com/omacom/omarchy", author = "David Heinemeier Hansson", revision = "d1d1735" }, { name = "folio", url = "https://github.com/omacom/folio", author = "David Heinemeier Hansson", revision = "e01caf3" }]
+
+[icons."foot"]
+class = "derived-other"
+license = "CC-BY-SA-4.0"
+modifications = "Footprint on a new tile with a cursor."
+changed = "2026-12-30"
+sources = [{ name = "foot logo", url = "https://codeberg.org/dnkl/foot", author = "Lennard Hofmann", revision = "0f97371" }, { name = "Omarchy Papercraft template", url = "https://github.com/omacom/omarchy", author = "David Heinemeier Hansson", revision = "d1d1735" }]
+
+[icons."gliff"]
+class = "derived-omarchy"
+license = "MIT"
+modifications = "New Tahoe tile, colours and depth; the composition follows the Omarchy template."
+changed = "2026-12-30"
+sources = [{ name = "Omarchy Papercraft template", url = "https://github.com/omacom/omarchy", author = "David Heinemeier Hansson", revision = "d1d1735" }, { name = "gliff", url = "https://github.com/omacom/gliff", author = "Kevin McConnell", revision = "2f5a49a" }]
+
+[icons."google-chrome"]
+class = "mactahoe"
+license = "GPL-3.0-only"
+modifications = "None. Copied byte for byte on 2026-12-30; only the file name differs."
+sha256 = "d58bd7ee67a3f4610a6eef54e86a1a8d33a2cbb005f75324cfafee68930f9296"
+mark = { owner = "Google", terms = "rules", url = "https://about.google/brand-resource-center/rules/" }
+sources = [{ name = "MacTahoe icon theme", url = "https://github.com/vinceliuice/MacTahoe-icon-theme/blob/839848b9a8a38a92a6936e30c4abe35cc6f2546d/src/apps/scalable/google-chrome.svg", author = "Vince Liuice and contributors", revision = "839848b" }]
+
+[icons."google-contacts"]
+class = "derived-omarchy"
+license = "MIT"
+modifications = "Person glyph redrawn on a new Tahoe tile."
+changed = "2026-12-30"
+mark = { owner = "Google", terms = "rules", url = "https://about.google/brand-resource-center/rules/" }
+sources = [{ name = "Omarchy Papercraft template", url = "https://github.com/omacom/omarchy", author = "David Heinemeier Hansson", revision = "d1d1735" }]
+
+[icons."google-maps"]
+class = "derived-omarchy"
+license = "MIT"
+modifications = "Pin outline from the template, coloured bands and map drawn for this project."
+changed = "2026-12-30"
+mark = { owner = "Google", terms = "rules", url = "https://about.google/brand-resource-center/rules/" }
+sources = [{ name = "Omarchy Papercraft template", url = "https://github.com/omacom/omarchy", author = "David Heinemeier Hansson", revision = "d1d1735" }]
+
+[icons."google-messages"]
+class = "derived-omarchy"
+license = "MIT"
+modifications = "Bubble redrawn after the template on a new Tahoe tile."
+changed = "2026-12-30"
+mark = { owner = "Google", terms = "rules", url = "https://about.google/brand-resource-center/rules/" }
+sources = [{ name = "Omarchy Papercraft template", url = "https://github.com/omacom/omarchy", author = "David Heinemeier Hansson", revision = "d1d1735" }]
+
+[icons."google-photos"]
+class = "derived-omarchy"
+license = "MIT"
+modifications = "Pinwheel drawn from four half circles."
+changed = "2026-12-30"
+mark = { owner = "Google", terms = "rules", url = "https://about.google/brand-resource-center/rules/" }
+sources = [{ name = "Omarchy Papercraft template", url = "https://github.com/omacom/omarchy", author = "David Heinemeier Hansson", revision = "d1d1735" }]
+
+[icons."herdr"]
+class = "derived-other"
+license = "Apache-2.0"
+modifications = "Ram glyph on a new tile."
+changed = "2026-12-30"
+sources = [{ name = "herdr", url = "https://github.com/herdrdev/herdr", author = "herdr authors", revision = "fc0f99a" }, { name = "Omarchy Papercraft template", url = "https://github.com/omacom/omarchy", author = "David Heinemeier Hansson", revision = "d1d1735" }]
+
+[icons."hey"]
+class = "derived-omarchy"
+license = "MIT"
+modifications = "Hand outline from the template on a new Tahoe tile."
+changed = "2026-12-30"
+mark = { owner = "37signals", terms = "not-read", url = "https://www.hey.com" }
+sources = [{ name = "Omarchy Papercraft template", url = "https://github.com/omacom/omarchy", author = "David Heinemeier Hansson", revision = "d1d1735" }]
+
+[icons."hwloc"]
+class = "original"
+license = "GPL-3.0-only"
+modifications = "Drawn for this project."
+changed = "2026-12-30"
+sources = []
+
+[icons."hype"]
+class = "derived-omarchy"
+license = "MIT"
+modifications = "New Tahoe tile, colours and depth; the composition follows the Omarchy template."
+changed = "2026-12-30"
+sources = [{ name = "Omarchy Papercraft template", url = "https://github.com/omacom/omarchy", author = "David Heinemeier Hansson", revision = "d1d1735" }, { name = "hype", url = "https://github.com/omacom/hype", author = "David Heinemeier Hansson", revision = "4000fa3" }]
+
+[icons."io.github.lgse.Strata"]
+class = "derived-other"
+license = "MIT"
+modifications = "Logo redrawn on a new tile."
+changed = "2026-12-30"
+sources = [{ name = "strata", url = "https://github.com/lgse/strata", author = "LGSE Ltd.", revision = "c311f00" }]
+
+[icons."libreoffice-base"]
+class = "mactahoe"
+license = "GPL-3.0-only"
+modifications = "None. Copied byte for byte on 2026-12-30; only the file name differs."
+sha256 = "ce1e6885bf564f44d9cce9e73dc794a23c485ada6e815056ea3c27c497d2483a"
+mark = { owner = "The Document Foundation", terms = "rules", url = "https://wiki.documentfoundation.org/TradeMark_Policy" }
+sources = [{ name = "MacTahoe icon theme", url = "https://github.com/vinceliuice/MacTahoe-icon-theme/blob/839848b9a8a38a92a6936e30c4abe35cc6f2546d/src/apps/scalable/libreoffice-base.svg", author = "Vince Liuice and contributors", revision = "839848b" }]
+
+[icons."libreoffice-calc"]
+class = "original"
+license = "GPL-3.0-only"
+modifications = "Drawn for this project; not based on LibreOffice or MacTahoe artwork."
+changed = "2026-12-30"
+mark = { owner = "The Document Foundation", terms = "rules", url = "https://wiki.documentfoundation.org/TradeMark_Policy" }
+sources = []
+
+[icons."libreoffice-draw"]
+class = "mactahoe"
+license = "GPL-3.0-only"
+modifications = "None. Copied byte for byte on 2026-12-30; only the file name differs."
+sha256 = "6f4b84a5860f50b2f3fff2f6eab7f77a1fd90cfbd53ad155125bff824fbff46b"
+mark = { owner = "The Document Foundation", terms = "rules", url = "https://wiki.documentfoundation.org/TradeMark_Policy" }
+sources = [{ name = "MacTahoe icon theme", url = "https://github.com/vinceliuice/MacTahoe-icon-theme/blob/839848b9a8a38a92a6936e30c4abe35cc6f2546d/src/apps/scalable/libreoffice-draw.svg", author = "Vince Liuice and contributors", revision = "839848b" }]
+
+[icons."libreoffice-impress"]
+class = "original"
+license = "GPL-3.0-only"
+modifications = "Drawn for this project; not based on LibreOffice or MacTahoe artwork."
+changed = "2026-12-30"
+mark = { owner = "The Document Foundation", terms = "rules", url = "https://wiki.documentfoundation.org/TradeMark_Policy" }
+sources = []
+
+[icons."libreoffice-math"]
+class = "mactahoe"
+license = "GPL-3.0-only"
+modifications = "None. Copied byte for byte on 2026-12-30; only the file name differs."
+sha256 = "6c37daabdf365c21cb12a2e1b56671de7b407241dbd3f84f947cbce95a057d1e"
+mark = { owner = "The Document Foundation", terms = "rules", url = "https://wiki.documentfoundation.org/TradeMark_Policy" }
+sources = [{ name = "MacTahoe icon theme", url = "https://github.com/vinceliuice/MacTahoe-icon-theme/blob/839848b9a8a38a92a6936e30c4abe35cc6f2546d/src/apps/scalable/libreoffice-math.svg", author = "Vince Liuice and contributors", revision = "839848b" }]
+
+[icons."libreoffice-startcenter"]
+class = "mactahoe"
+license = "GPL-3.0-only"
+modifications = "None. Copied byte for byte on 2026-12-30; only the file name differs."
+sha256 = "9fd0a7c28c6e61be1a9ef0634dd81aaa6bf3cd36f2824eecaa82eb05fa5e045a"
+mark = { owner = "The Document Foundation", terms = "rules", url = "https://wiki.documentfoundation.org/TradeMark_Policy" }
+sources = [{ name = "MacTahoe icon theme", url = "https://github.com/vinceliuice/MacTahoe-icon-theme/blob/839848b9a8a38a92a6936e30c4abe35cc6f2546d/src/apps/scalable/libreoffice.svg", author = "Vince Liuice and contributors", revision = "839848b" }]
+
+[icons."libreoffice-writer"]
+class = "original"
+license = "GPL-3.0-only"
+modifications = "Drawn for this project; not based on LibreOffice or MacTahoe artwork."
+changed = "2026-12-30"
+mark = { owner = "The Document Foundation", terms = "rules", url = "https://wiki.documentfoundation.org/TradeMark_Policy" }
+sources = []
+
+[icons."LimineSnapperSync"]
+class = "derived-other"
+license = "GPL-3.0-only"
+modifications = "Logo redrawn on a new tile. The editable source is this SVG and tools/build_icons.py."
+changed = "2026-12-30"
+sources = [{ name = "limine-snapper-sync", url = "https://gitlab.com/Zesko/limine-snapper-sync", author = "Zesko", revision = "0a09796" }]
+
+[icons."localsend"]
+class = "mactahoe"
+license = "GPL-3.0-only"
+modifications = "None. Copied byte for byte on 2026-12-30; only the file name differs."
+sha256 = "887222da93e384643fcdef5ab10da89e48624c292b6e977214f9bcbf0330ab6d"
+sources = [{ name = "MacTahoe icon theme", url = "https://github.com/vinceliuice/MacTahoe-icon-theme/blob/839848b9a8a38a92a6936e30c4abe35cc6f2546d/src/apps/scalable/localsend.svg", author = "Vince Liuice and contributors", revision = "839848b" }]
+
+[icons."map-globe"]
+class = "original"
+license = "GPL-3.0-only"
+modifications = "Drawn for this project."
+changed = "2026-12-30"
+sources = []
+
+[icons."micro"]
+class = "derived-other"
+license = "MIT"
+modifications = "Logo glyph on a new tile."
+changed = "2026-12-30"
+sources = [{ name = "micro", url = "https://github.com/micro-editor/micro", author = "Zachary Yedidia et al.", revision = "ffad645" }]
+
+[icons."monologue"]
+class = "derived-omarchy"
+license = "MIT"
+modifications = "New Tahoe tile, colours and depth; the composition follows the Omarchy template."
+changed = "2026-12-30"
+sources = [{ name = "Omarchy Papercraft template", url = "https://github.com/omacom/omarchy", author = "David Heinemeier Hansson", revision = "d1d1735" }, { name = "monologue", url = "https://github.com/omacom/monologue", author = "David Heinemeier Hansson", revision = "28fa956" }]
+
+[icons."mpv"]
+class = "mactahoe"
+license = "GPL-3.0-only"
+modifications = "None. Copied byte for byte on 2026-12-30; only the file name differs."
+sha256 = "820c6648b25e98b937c61893252463ce58061f58044a862daf457bd342c2e36e"
+sources = [{ name = "MacTahoe icon theme", url = "https://github.com/vinceliuice/MacTahoe-icon-theme/blob/839848b9a8a38a92a6936e30c4abe35cc6f2546d/src/apps/scalable/mpv.svg", author = "Vince Liuice and contributors", revision = "839848b" }]
+
+[icons."netflix"]
+class = "mactahoe"
+license = "GPL-3.0-only"
+modifications = "None. Copied byte for byte on 2026-12-30; only the file name differs."
+sha256 = "bdf8bfb6925501281f9324714e7a4f08023530b1e582a70f4ba49ee6783e8574"
+mark = { owner = "Netflix", terms = "rules", url = "https://help.netflix.com/en/legal/media-terms-and-conditions" }
+sources = [{ name = "MacTahoe icon theme", url = "https://github.com/vinceliuice/MacTahoe-icon-theme/blob/839848b9a8a38a92a6936e30c4abe35cc6f2546d/src/apps/scalable/netflix.svg", author = "Vince Liuice and contributors", revision = "839848b" }]
+
+[icons."noctalia"]
+class = "derived-other"
+license = "MIT"
+modifications = "App SVG placed on a new tile."
+changed = "2026-12-30"
+sources = [{ name = "noctalia", url = "https://github.com/noctalia-dev/noctalia", author = "Noctalia authors", revision = "1da7c40" }]
+
+[icons."nvim"]
+class = "mactahoe"
+license = "GPL-3.0-only"
+modifications = "None. Copied byte for byte on 2026-12-30; only the file name differs."
+sha256 = "0c1f2d0ed107993fe271e828e5b4369280967cfb84944a7f7f09e003fe35bfcf"
+sources = [{ name = "MacTahoe icon theme", url = "https://github.com/vinceliuice/MacTahoe-icon-theme/blob/839848b9a8a38a92a6936e30c4abe35cc6f2546d/src/apps/scalable/neovim.svg", author = "Vince Liuice and contributors", revision = "839848b" }, { name = "Neovim logo (CC BY 3.0)", url = "https://neovim.io", author = "Jason Long", revision = "read 2026-12-30" }]
+
+[icons."obsidian"]
+class = "mactahoe"
+license = "GPL-3.0-only"
+modifications = "None. Copied byte for byte on 2026-12-30; only the file name differs."
+sha256 = "14daca63795449b72db705b6acc84d1cd43d52ff7264086049b46fdac82ec6b9"
+mark = { owner = "Obsidian", terms = "rules", url = "https://obsidian.md/brand" }
+sources = [{ name = "MacTahoe icon theme", url = "https://github.com/vinceliuice/MacTahoe-icon-theme/blob/839848b9a8a38a92a6936e30c4abe35cc6f2546d/src/apps/scalable/obsidian.svg", author = "Vince Liuice and contributors", revision = "839848b" }]
+
+[icons."omacalc"]
+class = "original"
+license = "GPL-3.0-only"
+modifications = "Drawn for this project."
+changed = "2026-12-30"
+sources = []
+
+[icons."omacut"]
+class = "derived-omarchy"
+license = "MIT"
+modifications = "New Tahoe tile, colours and depth; the composition follows the Omarchy template."
+changed = "2026-12-30"
+sources = [{ name = "Omarchy Papercraft template", url = "https://github.com/omacom/omarchy", author = "David Heinemeier Hansson", revision = "d1d1735" }, { name = "omacut", url = "https://github.com/omacom/omacut", author = "David Heinemeier Hansson", revision = "56d9140" }]
+
+[icons."omarchy-agent"]
+class = "derived-omarchy"
+license = "Apache-2.0"
+modifications = "Robot glyph placed on a new tile."
+changed = "2026-12-30"
+sources = [{ name = "Omarchy Papercraft template", url = "https://github.com/omacom/omarchy", author = "David Heinemeier Hansson", revision = "d1d1735" }, { name = "Material Design Icons: robot", url = "https://github.com/Templarian/MaterialDesign", author = "Pictogrammers (GreenTurtwig)", revision = "2424e74" }]
+
+[icons."omarchy-agent-claude"]
+class = "derived-omarchy"
+license = "MIT"
+modifications = "Spark outline from the template beside a block cursor."
+changed = "2026-12-30"
+mark = { owner = "Anthropic", terms = "permission", url = "https://www.anthropic.com/legal/trademark-guidelines" }
+sources = [{ name = "Omarchy Papercraft template", url = "https://github.com/omacom/omarchy", author = "David Heinemeier Hansson", revision = "d1d1735" }]
+
+[icons."omarchy-browser"]
+class = "original"
+license = "GPL-3.0-only"
+modifications = "Drawn for this project."
+changed = "2026-12-30"
+sources = []
+
+[icons."omarchy-discord"]
+class = "mactahoe"
+license = "GPL-3.0-only"
+modifications = "None. Copied byte for byte on 2026-12-30; only the file name differs."
+sha256 = "2184bf24d077bab0c1f5d3a4ee078f04e97ca6531f2653eedf51905389972a16"
+mark = { owner = "Discord", terms = "permission", url = "https://discord.com/branding" }
+sources = [{ name = "MacTahoe icon theme", url = "https://github.com/vinceliuice/MacTahoe-icon-theme/blob/839848b9a8a38a92a6936e30c4abe35cc6f2546d/src/apps/scalable/discord.svg", author = "Vince Liuice and contributors", revision = "839848b" }]
+
+[icons."omarchy-game-vibes"]
+class = "derived-omarchy"
+license = "MIT"
+modifications = "Cartridge composition from the template; the pixel art on the screen is new."
+changed = "2026-12-30"
+sources = [{ name = "Omarchy Papercraft template", url = "https://github.com/omacom/omarchy", author = "David Heinemeier Hansson", revision = "d1d1735" }]
+
+[icons."omarchy-spotify"]
+class = "mactahoe"
+license = "GPL-3.0-only"
+modifications = "None. Copied byte for byte on 2026-12-30; only the file name differs."
+sha256 = "f967fb26f09cd75e4ead273dd31203625973a43182dbf4bb0b261ec4048fcec1"
+mark = { owner = "Spotify", terms = "rules", url = "https://developer.spotify.com/documentation/design" }
+sources = [{ name = "MacTahoe icon theme", url = "https://github.com/vinceliuice/MacTahoe-icon-theme/blob/839848b9a8a38a92a6936e30c4abe35cc6f2546d/src/apps/scalable/spotify-client.svg", author = "Vince Liuice and contributors", revision = "839848b" }]
+
+[icons."omarchy-terminal"]
+class = "mactahoe"
+license = "GPL-3.0-only"
+modifications = "None. Copied byte for byte on 2026-12-30; only the file name differs."
+sha256 = "de120d786536281adf81d69e2a778a404dd7a5981668ccb82a695e7f621229f5"
+sources = [{ name = "MacTahoe icon theme", url = "https://github.com/vinceliuice/MacTahoe-icon-theme/blob/839848b9a8a38a92a6936e30c4abe35cc6f2546d/src/apps/scalable/terminal.svg", author = "Vince Liuice and contributors", revision = "839848b" }]
+
+[icons."omarchy_iconic"]
+class = "derived-other"
+license = "MIT"
+modifications = "App icon redrawn on a new tile."
+changed = "2026-12-30"
+sources = [{ name = "omarchy_iconic 0.2.0", url = "https://github.com/UnderStackDev/omarchy_iconic", author = "UnderStackDev", revision = "package 0.2.0" }]
+
+[icons."omasettings"]
+class = "original"
+license = "GPL-3.0-only"
+modifications = "Drawn for this project."
+changed = "2026-12-30"
+sources = []
+
+[icons."omasnap"]
+class = "derived-omarchy"
+license = "MIT"
+modifications = "New Tahoe tile, colours and depth; the composition follows the Omarchy template."
+changed = "2026-12-30"
+sources = [{ name = "Omarchy Papercraft template", url = "https://github.com/omacom/omarchy", author = "David Heinemeier Hansson", revision = "d1d1735" }, { name = "omasnap", url = "https://github.com/omacom/omasnap", author = "Tobi Lütke", revision = "ab3a39e" }]
+
+[icons."omaview"]
+class = "derived-omarchy"
+license = "MIT"
+modifications = "New Tahoe tile, colours and depth; the composition follows the Omarchy template."
+changed = "2026-12-30"
+sources = [{ name = "Omarchy Papercraft template", url = "https://github.com/omacom/omarchy", author = "David Heinemeier Hansson", revision = "d1d1735" }, { name = "omaview", url = "https://github.com/omacom/omaview", author = "David Heinemeier Hansson", revision = "e2ed6fb" }]
+
+[icons."omawrite"]
+class = "derived-omarchy"
+license = "MIT"
+modifications = "New Tahoe tile, colours and depth; the composition follows the Omarchy template."
+changed = "2026-12-30"
+sources = [{ name = "Omarchy Papercraft template", url = "https://github.com/omacom/omarchy", author = "David Heinemeier Hansson", revision = "d1d1735" }, { name = "omawrite", url = "https://github.com/omacom/omawrite", author = "David Heinemeier Hansson", revision = "f4e8f01" }]
+
+[icons."org.gitfourchette.gitfourchette"]
+class = "derived-other"
+license = "GPL-3.0-only"
+modifications = "Monogram redrawn on a new tile. The editable source is this SVG and tools/build_icons.py."
+changed = "2026-12-30"
+sources = [{ name = "gitfourchette", url = "https://github.com/jorio/gitfourchette", author = "Iliyas Jorio", revision = "f295054" }]
+
+[icons."org.gnome.DiskUtility"]
+class = "original"
+license = "GPL-3.0-only"
+modifications = "Drawn for this project."
+changed = "2026-12-30"
+sources = []
+
+[icons."org.gnome.gitg"]
+class = "original"
+license = "GPL-3.0-only"
+modifications = "Drawn for this project."
+changed = "2026-12-30"
+sources = []
+
+[icons."org.gnome.Papers"]
+class = "original"
+license = "GPL-3.0-only"
+modifications = "Drawn for this project."
+changed = "2026-12-30"
+sources = []
+
+[icons."org.quickshell"]
+class = "mactahoe"
+license = "GPL-3.0-only"
+modifications = "None. Copied byte for byte on 2026-12-30; only the file name differs."
+sha256 = "e54eeee72fadff58280392294ec72ce9a226ef91af9f06c435ada4e173f439af"
+sources = [{ name = "MacTahoe icon theme", url = "https://github.com/vinceliuice/MacTahoe-icon-theme/blob/839848b9a8a38a92a6936e30c4abe35cc6f2546d/src/apps/scalable/org.quickshell.svg", author = "Vince Liuice and contributors", revision = "839848b" }]
+
+[icons."pinentry"]
+class = "original"
+license = "GPL-3.0-only"
+modifications = "Drawn for this project."
+changed = "2026-12-30"
+sources = []
+
+[icons."plain"]
+class = "derived-omarchy"
+license = "MIT"
+modifications = "New Tahoe tile, colours and depth; the composition follows the Omarchy template."
+changed = "2026-12-30"
+sources = [{ name = "Omarchy Papercraft template", url = "https://github.com/omacom/omarchy", author = "David Heinemeier Hansson", revision = "d1d1735" }, { name = "plain", url = "https://github.com/omacom/plain", author = "David Heinemeier Hansson", revision = "1cd9712" }]
+
+[icons."printer"]
+class = "original"
+license = "GPL-3.0-only"
+modifications = "Drawn for this project."
+changed = "2026-12-30"
+sources = []
+
+[icons."qv4l2"]
+class = "original"
+license = "GPL-3.0-only"
+modifications = "Drawn for this project."
+changed = "2026-12-30"
+sources = []
+
+[icons."qvidcap"]
+class = "original"
+license = "GPL-3.0-only"
+modifications = "Drawn for this project."
+changed = "2026-12-30"
+sources = []
+
+[icons."security-medium"]
+class = "mactahoe"
+license = "GPL-3.0-only"
+modifications = "None. Copied byte for byte on 2026-12-30; only the file name differs."
+sha256 = "69e734de2c322bca974228e82f7e038bac3b84241fccf239f424c26f80d8e3ae"
+sources = [{ name = "MacTahoe icon theme", url = "https://github.com/vinceliuice/MacTahoe-icon-theme/blob/839848b9a8a38a92a6936e30c4abe35cc6f2546d/src/apps/scalable/preferences-security.svg", author = "Vince Liuice and contributors", revision = "839848b" }]
+
+[icons."signed"]
+class = "derived-omarchy"
+license = "MIT"
+modifications = "New Tahoe tile, colours and depth; the composition follows the Omarchy template."
+changed = "2026-12-30"
+sources = [{ name = "Omarchy Papercraft template", url = "https://github.com/omacom/omarchy", author = "David Heinemeier Hansson", revision = "d1d1735" }, { name = "signed", url = "https://github.com/omacom/signed", author = "David Heinemeier Hansson", revision = "5955b5f" }]
+
+[icons."superwhisper"]
+class = "original"
+license = "GPL-3.0-only"
+modifications = "Drawn for this project after the look of the app's icon."
+changed = "2026-12-30"
+mark = { owner = "Superwhisper", terms = "permission", url = "https://superwhisper.com/terms" }
+sources = []
+
+[icons."text-editor"]
+class = "mactahoe"
+license = "GPL-3.0-only"
+modifications = "None. Copied byte for byte on 2026-12-30; only the file name differs."
+sha256 = "3756a88005181fb71f434b01b956cb3ef70185d1e24c11e33e90f96b3df8bedf"
+sources = [{ name = "MacTahoe icon theme", url = "https://github.com/vinceliuice/MacTahoe-icon-theme/blob/839848b9a8a38a92a6936e30c4abe35cc6f2546d/src/apps/scalable/text-editor.svg", author = "Vince Liuice and contributors", revision = "839848b" }]
+
+[icons."vicinae"]
+class = "mactahoe"
+license = "GPL-3.0-only"
+modifications = "None. Copied byte for byte on 2026-12-30; only the file name differs."
+sha256 = "62e18051d539206f379db72a0f6621e1fbd90502eda89c1cf42aa748456c136a"
+sources = [{ name = "MacTahoe icon theme", url = "https://github.com/vinceliuice/MacTahoe-icon-theme/blob/839848b9a8a38a92a6936e30c4abe35cc6f2546d/src/apps/scalable/vicinae.svg", author = "Vince Liuice and contributors", revision = "839848b" }]
+
+[icons."whatsapp"]
+class = "mactahoe"
+license = "GPL-3.0-only"
+modifications = "None. Copied byte for byte on 2026-12-30; only the file name differs."
+sha256 = "7c2b2c02134df2146947cfa704c1e9441f64d3237d8e67da1f9086e43bf2a31a"
+mark = { owner = "Meta", terms = "permission", url = "https://about.meta.com/brand/resources/whatsapp/whatsapp-brand" }
+sources = [{ name = "MacTahoe icon theme", url = "https://github.com/vinceliuice/MacTahoe-icon-theme/blob/839848b9a8a38a92a6936e30c4abe35cc6f2546d/src/apps/scalable/whatsapp.svg", author = "Vince Liuice and contributors", revision = "839848b" }]
+
+[icons."x"]
+class = "mactahoe"
+license = "GPL-3.0-only"
+modifications = "None. Copied byte for byte on 2026-12-30; only the file name differs."
+sha256 = "09f40ea02557f72d084c9b9eabc06ee3acbb9f6bdffdda38fba0b2d6ea0c8c06"
+mark = { owner = "X Corp.", terms = "not-read", url = "https://about.x.com/en/who-we-are/brand-toolkit" }
+sources = [{ name = "MacTahoe icon theme", url = "https://github.com/vinceliuice/MacTahoe-icon-theme/blob/839848b9a8a38a92a6936e30c4abe35cc6f2546d/src/apps/scalable/twitter.svg", author = "Vince Liuice and contributors", revision = "839848b" }]
+
+[icons."youtube"]
+class = "mactahoe"
+license = "GPL-3.0-only"
+modifications = "None. Copied byte for byte on 2026-12-30; only the file name differs."
+sha256 = "f28ab3f6d0f7f83ce64d1667a848a531c166049cfbf4a31707cb2dee64e9726b"
+mark = { owner = "Google", terms = "permission", url = "https://brand.youtube" }
+sources = [{ name = "MacTahoe icon theme", url = "https://github.com/vinceliuice/MacTahoe-icon-theme/blob/839848b9a8a38a92a6936e30c4abe35cc6f2546d/src/apps/scalable/youtube.svg", author = "Vince Liuice and contributors", revision = "839848b" }]
+
+[icons."zoom"]
+class = "mactahoe"
+license = "GPL-3.0-only"
+modifications = "None. Copied byte for byte on 2026-12-30; only the file name differs."
+sha256 = "b3d1abbabef651b7b0bb8fbb84aa44e2897de3866277b4a7370d9af64be4bd73"
+mark = { owner = "Zoom", terms = "permission", url = "https://brand.zoom.us/usage-legal" }
+sources = [{ name = "MacTahoe icon theme", url = "https://github.com/vinceliuice/MacTahoe-icon-theme/blob/839848b9a8a38a92a6936e30c4abe35cc6f2546d/src/apps/scalable/Zoom.svg", author = "Vince Liuice and contributors", revision = "839848b" }]

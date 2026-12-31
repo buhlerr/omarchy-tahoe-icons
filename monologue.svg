@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="64" height="64" viewBox="0 0 64 64">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a4d57"/><stop offset="1" stop-color="#1c1d22"/></linearGradient><linearGradient id="rim" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.4"/><stop offset=".35" stop-color="#fff" stop-opacity="0.080"/><stop offset=".65" stop-color="#fff" stop-opacity="0.080"/><stop offset="1" stop-color="#fff" stop-opacity="0.320"/></linearGradient><linearGradient id="dot" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9cc1ff"/><stop offset="1" stop-color="#4f86f2"/></linearGradient></defs>
+<g fill="#000"><rect x="2.6" y="3.6" width="58.8" height="58.8" rx="14.4" opacity=".05"/><rect x="3.1" y="4.1" width="57.8" height="57.6" rx="13.9" opacity=".07"/><rect x="3.6" y="4.5" width="56.8" height="56.3" rx="13.4" opacity=".1"/></g>
+<rect x="4" y="4" width="56" height="56" rx="13" fill="url(#bg)"/>
+<circle cx="32" cy="32.900" r="18.500" fill="#000" opacity=".3"/><circle cx="32" cy="32" r="17.300" fill="none" stroke="#f5f5f7" stroke-width="2.400"/><circle cx="32" cy="32" r="13.600" fill="url(#dot)"/>
+<rect x="4.4" y="4.4" width="55.2" height="55.2" rx="12.6" fill="none" stroke="url(#rim)" stroke-width=".8"/>
+</svg>
